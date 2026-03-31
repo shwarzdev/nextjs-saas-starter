@@ -1,5 +1,7 @@
 # snip
 
+![Screenshot](screenshot.png)
+
 URL shortener with analytics. Next.js 14 App Router, Prisma SQLite, NextAuth with GitHub OAuth. Dashboard shows all your links and click counts. Deploy on Vercel, works out of the box.
 
 ## Stack
